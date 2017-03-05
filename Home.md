@@ -6,9 +6,9 @@ We recruited two COHORTS of dance students beginning undergraduate dance degrees
 
 During the project, participants completed the following tasks:  
 ATTA - Abbreviated Torrance Test for Adults (first session only)  
-CAB - three tests adapted from the Comprehensive Ability Battery (Fs, Fi and O) (All three sessions)  
+CAB - three tests Fs, Fi and O adapted from Hakstian & Cattell's (1974) Comprehensive Ability Battery (All three sessions)  
 SCI - Scale of Canonical Imagery (first session only)  
-RRQ - a version of the Experiential Imagery Scale (May et al, 2014) (All three sessions)  
+RRQ - a version of the Experiential Imagery Scale (May et al, 2012) (All three sessions)  
 ATD - Attitude to Dreams scale (2nd session only)
 
 Participants also provided their age and sex. 
